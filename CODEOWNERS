@@ -1,0 +1,16 @@
+# 代码审查责任人（CODEOWNERS）
+# 语法：<路径> <GitHub 账号>
+# 请将下方占位账号替换为实际维护者 GitHub 用户名
+
+# 默认：所有文件
+*       @your-github-username
+
+# 核心配置与工程化
+/vite.config.ts          @your-github-username
+/tsconfig.json           @your-github-username
+/eslint.config.js        @your-github-username
+
+# 状态管理与接口层
+/src/stores/             @your-github-username
+/src/api/                @your-github-username
+/src/utils/request.ts    @your-github-username
